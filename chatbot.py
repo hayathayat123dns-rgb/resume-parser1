@@ -7,7 +7,7 @@ st.set_page_config(page_title="AI Chatbot")
 st.title("AI Chatbot")
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-MODEL = "gemini-3.6-flash"
+MODEL = "gemini-3.5-flash-lite"
 
 with st.sidebar:
    st.header("Settings")
