@@ -2,3 +2,9 @@ streamlit
 pypdf
 reportlab
 google-genai
+numpy 
+faiss-cpu 
+python-docx 
+beautifulsoup4
+langchain-text-splitters
+requests 
